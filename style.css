@@ -1,0 +1,139 @@
+* {
+  overflow-x: hidden;
+}
+
+.body {
+  margin: 0;
+}
+
+
+
+.topbar {
+  background: #e6e6e6;
+  color: #504f4f;
+  height: 70px;
+  font-size: 20px;
+  white-space: nowrap;
+  position: relative;
+}
+
+.header {
+  margin-top: 1%;
+}
+
+.header .contactset {
+  display: flex;
+  justify-content: center;
+  gap: 1%;
+}
+
+.contactset .contdetail {
+  font-size: larger;
+  font-weight: 700;
+  margin-bottom: 0px;
+}
+
+.timeset {
+  display: flex;
+  justify-content: center;
+  gap: 1%;
+  font-weight: 700;
+}
+
+.iconssection {
+  display: flex;
+  justify-content: end;
+  gap: 3%;
+}
+
+.headnav {
+  background-color: #434343;
+  margin-top: 30px;
+  height: 120px;
+}
+
+.headnav ul li a {
+  color: rgb(186, 180, 180);
+  font-weight: 600;
+  font-size: larger;
+}
+
+.buttonssection {
+  display: flex;
+  justify-content: center;
+  gap: 1%;
+}
+
+.aboutsection {
+  display: flex;
+  margin-left: 10%;
+  margin-top: 50px;
+  gap: 50%;
+}
+
+.aboutsection h3 {
+  overflow-y: hidden;
+  font-weight: 500;
+  font-size: 50px;
+}
+
+.aboutsection p {
+  font-size: 21px;
+}
+
+.readmore {
+  background: none;
+  color: chocolate;
+  border: none;
+}
+
+.abtgallery .card {
+  background-color: #504f4f;
+  color: white;
+  border: none;
+  margin-top: 30px;
+  margin-right: 20%;
+  margin-left: 20%;
+  border-radius: 0%;
+}
+
+.abtgallery .card-body {
+  padding: 50px;
+  font-size: 17px;
+}
+
+.featuredsection {
+  background-color: #504f4f;
+  color: white;
+  margin-top: 1%;
+  height: 100vh;
+
+}
+.btnsection {
+  border: 1px solid white;
+  width: 400px;
+  padding: 20px;
+  margin-top: 10px;
+}
+
+.btnfeature {
+  background: none;
+  color: white;
+  border: none;
+}
+
+.gallery img {
+  height: 400px;
+  object-fit: cover;
+  width: 100%;
+  overflow-y: hidden;
+}
+
+
+
+.detailbar {
+  margin-top: 10px;
+}
+.detailbar h2, h4 {
+  overflow-y: hidden;
+}
